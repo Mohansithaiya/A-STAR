@@ -2,7 +2,7 @@
 <h3>Name:  Mohan S   </h3>
 <h3>Register Number:  212223240094    </h3>
 
-# Date:4/12/26
+# Date: 05/12/2026
 <H3>Aim:</H3>
 <p>To ImplementA * Search algorithm for a Graph using Python 3.</p>
 <H3>Algorithm:</H3>
